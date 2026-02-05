@@ -175,7 +175,7 @@ st.markdown("""
 # ---------------------------------------------------------------------------
 
 EXCEL_PATH = Path(__file__).parent / "Movie poster Description..xlsx"
-API_KEY = "AIzaSyBSftwwCYnf3kyx8U0lHjRIKICfLhOM3CI"
+API_KEY = st.secrets.get("GEMINI_API_KEY", "")
 
 
 @st.cache_data
